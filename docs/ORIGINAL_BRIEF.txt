@@ -1,0 +1,160 @@
+GVN Consortium — Public Website Frontend Specification
+Master development prompt · Version 2.0 · December 2026
+How to use this document
+Paste the whole document into your AI coding tool and ask it to build in four phases, checking each before the next:
+1.  Folder structure, config.js, design system, header, footer, floating buttons.
+2.  Home, About, Services.
+3.  Team, Career, Contact, forms and modals.
+4.  Legal pages, chatbot, language and theme, testing, README, ZIP.
+Role: Act as a Senior UI/UX Designer, Frontend Developer and Corporate Website Specialist. Design and develop a complete, modern, responsive public corporate website for GVN Consortium (Global Visa Network), a visa consultancy and overseas employment support company in Dhaka, Bangladesh.
+1. Project scope (very important)
+Build the public website only. Visitors, job seekers and potential clients use it without any account or login. Backend and internal operations run on separate software.
+Do not build or link to: client, admin, super admin, employee or staff dashboards; data entry or file processing panels; application management; internal CRM; user, role or permission management; authentication; database; backend APIs.
+2. Company information
+• Name: GVN Consortium (Global Visa Network)
+• Location: Dhaka, Bangladesh
+• Established: 2019
+• Business focus: overseas employment consultancy, European work permit assistance, Serbia and Slovenia employment opportunities, job placement support, legal documentation assistance, pre-departure and post-arrival guidance.
+Communicate professionalism, trust, transparency and reliability. Do not invent licenses, government approvals, achievements, placement statistics or testimonials. Use editable placeholders where real information is unavailable.
+3. Design and branding
+Premium international corporate look: elegant, clean typography, professional spacing, modern icons, attractive hero sections, professional image layouts, consistent buttons and cards, subtle animation and smooth transitions.
+Role	Color	Suggested value
+Primary	Navy blue	#0A1F44
+Secondary	White	#FFFFFF
+Accent	Gold	#C9A227
+Supporting	Light gray	#F4F5F7
+Supporting	Dark gray	#374151
+Do not put gold text on white (contrast is about 2.4:1, below the 4.5:1 minimum for body text). Navy on gold is safe.
+Requirements: fully responsive (desktop, tablet, mobile), light and dark mode, English and Bangla switch, accessible navigation, reduced-motion support, SEO-friendly structure, fast loading.
+4. Public pages
+A. Home (index.html)
+1.  Header: logo, Home, About Us, Services, Our Team, Career, Contact Us, language switch, theme toggle, Get Consultation button. No login or dashboard links.
+2.  Hero: headline, short introduction, international employment background image, Explore Services and Contact Us buttons.
+3.  Company introduction: about GVN, experience since 2019, short service description.
+4.  Services overview: all major services with icons and descriptions.
+5.  Why choose us: professional assistance, documentation guidance, transparent communication, client support, employment opportunity guidance. Only verifiable claims.
+6.  Company progress: annual and cumulative charts, 2019–2026, placeholder values.
+7.  Gallery: office, working environment, authorized client or worker images.
+8.  Client feedback: genuine approved testimonials only, otherwise clearly marked placeholders.
+9.  FAQs
+10.  Consultation call to action
+11.  Footer
+B. About Us (about.html)
+Company overview, story, mission, vision, values, history timeline (2019–2026), management introduction, office gallery, license and documentation information, transparency and service policy, fee and refund policy, fraud awareness and safety, FAQs. Claim no government approval or license unless verified.
+C. Services (services.html)
+1.  European Work Permit Assistance: work permit support.
+2.  Job Placement Support: employment opportunity guidance and placement support. Use the word “Verified” only if the company can document how jobs are verified.
+3.  Legal Documentation Assistance: document preparation and processing support.
+4.  Pre-Departure and Post-Arrival Assistance: guidance before departure and after arrival.
+Each service has an icon, title, description, key benefits, Learn More button, detail section or modal, and consultation call to action. Do not guarantee visa approval, employment or processing time.
+D. Our Team (team.html)
+Public directory with profile cards. Possible positions: CEO, Managing Director, General Manager, Operations Manager, Project Manager, Lead Developer, Frontend Developer, Backend Developer, UI/UX Designer, Documentation Officer, Client Support Executive, others.
+Each profile: photo, full name, job title, department, short biography, expertise, LinkedIn link if available. Include search, department filter and profile modal. Use placeholders until authorized information is supplied. Do not show internal system roles (such as Super Admin or Database Administrator) unless the company asks.
+E. Career (career.html)
+For people applying to work at GVN Consortium. Include career introduction, why work with us, working environment and current vacancies. Each vacancy shows description, responsibilities, qualifications, employment type, location, salary range placeholder, deadline and Apply Now button.
+Create DEMO vacancies, clearly marked as not real recruitment: Frontend Developer, Backend Developer, Data Entry Executive, Client Support Executive.
+Application form: full name, email, phone, position, education, experience, CV upload, cover letter, privacy consent. Frontend validation only; nothing is sent or stored.
+F. Contact Us (contact.html)
+Address, phone, official email, office hours, Google Maps section, contact form and consultation request form. All contact details are editable placeholders.
+Fields: full name, phone, email, preferred destination, interested service, message, privacy consent.
+Validate on the frontend and show success and error messages. Do not submit or store data.
+Honest form messages: until a backend is connected, the success message on every form must say the demo did not send anything and point visitors to WhatsApp or phone. Connect real submission before launch, or every enquiry is lost.
+G. Privacy Policy (privacy-policy.html)
+Information collection, usage, data protection, third-party services, contact information.
+H. Terms and Conditions (terms.html)
+Website usage, service information, user responsibilities, disclaimer, limitation of liability.
+I. Cookie Policy (cookie-policy.html)
+Cookie usage, necessary cookies, analytics cookies, cookie preferences.
+Mark all legal pages for company and legal review before publication.
+5. AI chat assistant
+GVN AI Assistant, on every public page: floating button, modern chat window, welcome message, input, send button, suggested questions, minimize and close.
+Suggested questions:
+• What services does GVN Consortium provide?
+• How can I apply for a job?
+• What documents may be required?
+• How can I contact the office?
+• Which destinations do you support?
+Frontend demonstration only, with no AI API. It must never guarantee visa approval or employment, invent fees or processing times, give false legal information or reveal private client information.
+6. Interactive features
+Build with HTML, CSS and vanilla JavaScript, all working without a backend: responsive navigation, mobile menu, theme toggle, language switch, smooth scrolling, dropdowns, image carousel, team search and filter, job search and filter, service, profile and job modals, FAQ accordion, contact and application form validation, CV upload interface, chatbot interface, toast notifications, back-to-top button.
+7. Charts
+Use Chart.js or similar for an annual progress chart, a cumulative progress chart and a company timeline. All statistics stay editable placeholders, visibly labelled as sample data, until verified figures are supplied.
+8. Images and assets
+Use professional images of international employment, European workplaces, consultancy, offices, teams, meetings and client support. Real employee and client photos only with authorization; otherwise placeholders. No broken images, consistent aspect ratios, descriptive alt text, optimized loading.
+9. Technology stack
+Use: HTML5, CSS3, vanilla JavaScript, Chart.js, Google Fonts (with a Bangla-capable font such as Hind Siliguri), Font Awesome or Lucide icons.
+Do not use: backend frameworks, Node.js backend, PHP, Laravel, Django, Express, databases or authentication APIs.
+Keep the code easy to maintain and ready for a separate backend later.
+10. Folder structure
+gvn-consortium-public-website/
+├── index.html
+├── about.html
+├── services.html
+├── team.html
+├── career.html
+├── contact.html
+├── privacy-policy.html
+├── terms.html
+├── cookie-policy.html
+├── assets/
+│   ├── css/style.css
+│   ├── js/
+│   │   ├── config.js
+│   │   ├── main.js
+│   │   ├── charts.js
+│   │   ├── data.js
+│   │   └── forms.js
+│   ├── images/ (logo, hero, team, office, gallery)
+│   └── icons/
+└── README.md
+11. SEO and accessibility
+Unique page titles, meta descriptions, semantic HTML, Open Graph metadata, descriptive alt text, keyboard navigation, visible focus states, accessible form labels, proper heading order, mobile-friendly layouts.
+Performance targets (Google Core Web Vitals, “good” thresholds): Largest Contentful Paint at or under 2.5 s, Interaction to Next Paint at or under 200 ms, Cumulative Layout Shift at or under 0.1.
+12. Floating contact buttons
+Show two fixed buttons on every public page. They stay visible while scrolling, keep the same position and sit outside the navigation bar.
+	Click to Chat	Click to Call
+Position	Bottom left	Bottom right
+Color	WhatsApp-style green (#128C7E)	Navy or gold
+Icon	White WhatsApp or chat	Phone, white on navy or navy on gold
+Effect	Subtle hover and click	Subtle pulse or hover, and click
+Action	Opens WhatsApp chat	Opens the device’s calling app
+Both are circular with a soft shadow, at least 48 × 48 px, with tooltips and aria-label text, and responsive on all devices.
+Central configuration (assets/js/config.js):
+const SITE_CONFIG = {
+  whatsappNumber: "8801XXXXXXXXX", // digits only, no +
+  phoneNumber: "+8801XXXXXXXXX",
+  whatsappMessage: "Hello GVN Consortium, I would like to know more about your services."
+};
+Build the links from this file:
+• Chat: https://wa.me/{whatsappNumber}?text={encodeURIComponent(whatsappMessage)}
+• Call: tel:{phoneNumber}
+Never use fake numbers. While a number is still a placeholder, clicking shows a “number not yet configured” toast instead of dialling. Replace with verified numbers before publication.
+Avoiding overlap:
+• Right side, bottom to top: Call, AI Assistant, Back to Top.
+• Left side: WhatsApp.
+• Toasts and cookie banner sit above the buttons.
+• Keep at least 16 px from screen edges, respect mobile safe areas, and add bottom padding so the footer is not covered.
+• The open chat window and mobile menu must not be obstructed.
+13. Conversion tracking (recommended addition)
+Prepare events so campaign results can be measured. Keep the GA4 and Meta Pixel IDs in config.js, leave them empty by default and load tracking only after cookie consent. Never send names, phone numbers, emails or CV details in events.
+Event	Trigger
+whatsapp_click	WhatsApp button
+call_click	Call button or phone link
+consultation_click	Get Consultation button
+form_submit_attempt	Valid demo form submission (not a lead until a backend exists)
+chat_open	AI Assistant opened
+Preserve UTM parameters in the page address so campaign traffic can be attributed.
+14. Final testing
+1.  Test every public page and all navigation links.
+2.  Check all CSS and JavaScript references and the browser console.
+3.  Test desktop, tablet and mobile layouts.
+4.  Test theme and language switching.
+5.  Test forms, validation, modals, search and filters.
+6.  Verify there are no broken images.
+7.  Test WhatsApp and call buttons on a real phone.
+8.  Confirm floating elements never overlap each other or key content.
+9.  Confirm no dashboard or internal management page exists.
+10.  Confirm the site runs with VS Code Live Server.
+15. Deliverables
+Complete source code, all HTML pages, CSS and JavaScript files, images and placeholders, README.md, a complete ZIP file and VS Code Live Server setup instructions.
+Final instruction: Build a complete, premium, production-style public website that is professional, informative, responsive, trustworthy and easy to use. Do not stop after the homepage: complete every page and every requested interaction.
